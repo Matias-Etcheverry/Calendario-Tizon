@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">proyecto-calendario</string>
+    <string name="title_activity_main">proyecto-calendario</string>
+    <string name="package_name">com.centro.cultural.tizon</string>
+    <string name="custom_url_scheme">com.centro.cultural.tizon</string>
+</resources>
